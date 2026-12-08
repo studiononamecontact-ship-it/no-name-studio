@@ -1,0 +1,109 @@
+[
+  {
+    "slug": "amano",
+    "title": "Amano",
+    "categories": [
+      "Branding",
+      "Packaging",
+      "Print",
+      "Webdesign"
+    ],
+    "description": "Identité visuelle et déclinaisons pour un univers de restauration.",
+    "images": [
+      "images/amano/branding/amano-affiche-boite.jpg",
+      "images/amano/branding/amano-logo-typo.jpg",
+      "images/amano/branding/amano-logo-icone.jpg",
+      "images/amano/branding/amano-devanture.jpg",
+      "images/amano/branding/amano-menu.jpg",
+      "images/amano/branding/amano-sac.jpg",
+      "images/amano/branding/amano-web-pc.jpg",
+      "images/amano/branding/amano-web-phone.jpg",
+      "images/amano/branding/amano-tshirt-1.jpg"
+    ]
+  },
+  {
+    "slug": "valerian",
+    "title": "Maison Valérian",
+    "categories": [
+      "Branding",
+      "Print",
+      "Packaging"
+    ],
+    "description": "Exploration de logotypes et supports imprimés.",
+    "images": [
+      "images/valerian/branding/valerian-logo-01.jpg",
+      "images/valerian/branding/valerian-logo-02.jpg",
+      "images/valerian/branding/valerian-logo-03.jpg",
+      "images/valerian/print/valerian-livret-couverture.jpg",
+      "images/valerian/print/valerian-livret-p1-2.jpg",
+      "images/valerian/print/valerian-packaging.jpg"
+    ]
+  },
+  {
+    "slug": "sipmysign",
+    "title": "Sip My Sign",
+    "categories": [
+      "Branding",
+      "Packaging",
+      "Print"
+    ],
+    "description": "Identité visuelle, déclinaisons produit et supports publicitaires.",
+    "images": [
+      "images/sipmysign/branding/sms-cover-logo.jpg",
+      "images/sipmysign/branding/sms-logo-01.jpg",
+      "images/sipmysign/branding/sms-shaker-balance.jpg",
+      "images/sipmysign/branding/sms-shaker-belier.jpg",
+      "images/sipmysign/branding/sms-sachet-belier-taureau.jpg",
+      "images/sipmysign/branding/sms-mockup-affiche-01.jpg"
+    ]
+  },
+  {
+    "slug": "brut",
+    "title": "Brut",
+    "categories": [
+      "Branding",
+      "Print",
+      "Webdesign",
+      "Signalétique"
+    ],
+    "description": "Un univers graphique décliné sur des supports physiques et numériques.",
+    "images": [
+      "images/brut/branding/brut-cup-full.jpg",
+      "images/brut/branding/brut-logo-vert.jpg",
+      "images/brut/branding/brut-maquette.jpg",
+      "images/brut/branding/brut-affiche.jpg",
+      "images/brut/branding/brut-tote-bag.jpg",
+      "images/brut/branding/brut-vitrophanie.jpg",
+      "images/brut/branding/brut-affiche-abribus.jpg"
+    ]
+  },
+  {
+    "slug": "magazine",
+    "title": "Magazine",
+    "categories": [
+      "Print"
+    ],
+    "description": "Travail de composition et de mise en page éditoriale.",
+    "images": [
+      "images/magazine/print/magazine-cover.jpg",
+      "images/magazine/print/magazine-mockup-1.jpg",
+      "images/magazine/print/magazine-mockup-2.jpg",
+      "images/magazine/print/magazine-mockup-3.jpg",
+      "images/magazine/print/magazine-mockup-4.jpg"
+    ]
+  },
+  {
+    "slug": "affichevoiture",
+    "title": "Affiches automobiles",
+    "categories": [
+      "Print"
+    ],
+    "description": "Composition graphique et mises en situation d’affiches.",
+    "images": [
+      "images/affichevoiture/print/affiche-voiture-01.jpg",
+      "images/affichevoiture/print/affiche-voiture-02.jpg",
+      "images/affichevoiture/print/affiche-voiture-03.jpg",
+      "images/affichevoiture/print/affiche-voiture-04.jpg"
+    ]
+  }
+]
